@@ -288,6 +288,10 @@ The prototype includes comprehensive mock APIs that simulate real backend functi
 5. Add tests if applicable
 6. Submit a pull request
 
+## WEBSITE : https://shadcn-ui-rho.vercel.app/
+
+## FIGMA : https://shock-web-60895489.figma.site/
+
 ## 📄 License
 
 This project is open source and available under the MIT License.
@@ -303,4 +307,5 @@ This project is open source and available under the MIT License.
 
 **Built with ❤️ for modern web development and accessibility**
 
-For questions or support, please open an issue in the repository.
+For questions or support, please open an issue in the repository.    
+
